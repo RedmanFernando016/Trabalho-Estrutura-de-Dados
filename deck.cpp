@@ -1,4 +1,5 @@
 #include "Deck.h"
+#include "Card.h"
 #include <string>
 #include <stdlib.h>
 #include <time.h>

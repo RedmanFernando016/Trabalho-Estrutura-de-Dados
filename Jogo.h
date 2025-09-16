@@ -1,6 +1,7 @@
 #ifndef Jogo_h
 #define Jogo_h
 #include "deck.h"
+#include "Card.h"
 
 bool esupertrunfo(const card &c);
 bool grupoA(const card &c);

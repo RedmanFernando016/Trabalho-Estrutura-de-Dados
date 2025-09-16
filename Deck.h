@@ -1,5 +1,6 @@
 #ifndef Deck_h
 #define Deck_h
+#include "Card.h"
 #include <string>
 
 
@@ -33,15 +34,6 @@ class fila{
         int head;
         int tail;
 
-};
-
-struct card{
-    std::string nome;
-    std::string grupo;
-    int peso_bruto;
-    int tamanho_motor;
-    int potencia;
-    float valor;
 };
 
 int  carregar_cartas_csv(const char* caminho, card buffer[], int cap);

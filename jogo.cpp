@@ -43,7 +43,7 @@ int compararatributo(const card &a, const card &b, int atributo){
     }
 };
 
-void cartasvencedor(fila &vencedor, const card &c_oponente, const card &c_vencedor);{
+void cartasvencedor(fila &vencedor, const card &c_oponente, const card &c_vencedor){
     vencedor.append(c_vencedor); // o vencedor recebe a carta que ele jogou
     vencedor.append(c_oponente); // o vencedor recebe a carta do oponente
 };
